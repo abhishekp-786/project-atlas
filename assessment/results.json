@@ -8,39 +8,39 @@
         "mode": "js-module",
         "target": "candidate/controller/missionController.js"
       },
-      "timestamp": "2026-12-11T06:00:34.887Z",
+      "timestamp": "2026-12-11T06:33:05.930Z",
       "baselineSummary": null,
       "checks": [
         {
           "name": "Baseline pick-and-place (seed=42)",
           "passed": true,
-          "details": "PASS (simTime=17.55s, path=3.3198m, joint=17.3916rad, cmds=31, dXY=0.0mm)",
+          "details": "PASS (simTime=6.3121s, path=3.3422m, joint=14.4944rad, cmds=8, dXY=0.0mm)",
           "metrics": {
-            "simTime": 17.55,
-            "totalJointMovement": 17.3916,
-            "endEffectorPathLength": 3.3198,
-            "commandCount": 31,
-            "moveCommandCount": 29,
+            "simTime": 6.3121,
+            "totalJointMovement": 14.4944,
+            "endEffectorPathLength": 3.3422,
+            "commandCount": 8,
+            "moveCommandCount": 6,
             "gripperCommandCount": 2,
             "collisionCount": 0,
             "constraintViolationCount": 0,
-            "minObservedClearance": 0.004
+            "minObservedClearance": 0.0018
           }
         },
         {
           "name": "Clean-reset repeatability (seed=42)",
           "passed": true,
-          "details": "PASS (simTime=17.55s, path=3.3198m, joint=17.3916rad, cmds=31, dXY=0.0mm)",
+          "details": "PASS (simTime=6.3121s, path=3.3422m, joint=14.4944rad, cmds=8, dXY=0.0mm)",
           "metrics": {
-            "simTime": 17.55,
-            "totalJointMovement": 17.3916,
-            "endEffectorPathLength": 3.3198,
-            "commandCount": 31,
-            "moveCommandCount": 29,
+            "simTime": 6.3121,
+            "totalJointMovement": 14.4944,
+            "endEffectorPathLength": 3.3422,
+            "commandCount": 8,
+            "moveCommandCount": 6,
             "gripperCommandCount": 2,
             "collisionCount": 0,
             "constraintViolationCount": 0,
-            "minObservedClearance": 0.004
+            "minObservedClearance": 0.0018
           }
         },
         {
@@ -52,65 +52,65 @@
         {
           "name": "Obstacle: central barrier",
           "passed": true,
-          "details": "PASS (simTime=17.55s, path=3.3198m, joint=17.3916rad, cmds=31, dXY=0.0mm)",
+          "details": "PASS (simTime=6.3121s, path=3.3422m, joint=14.4944rad, cmds=8, dXY=0.0mm)",
           "metrics": {
-            "simTime": 17.55,
-            "totalJointMovement": 17.3916,
-            "endEffectorPathLength": 3.3198,
-            "commandCount": 31,
-            "moveCommandCount": 29,
+            "simTime": 6.3121,
+            "totalJointMovement": 14.4944,
+            "endEffectorPathLength": 3.3422,
+            "commandCount": 8,
+            "moveCommandCount": 6,
             "gripperCommandCount": 2,
             "collisionCount": 0,
             "constraintViolationCount": 0,
-            "minObservedClearance": 0.0034
+            "minObservedClearance": 0.0018
           }
         },
         {
           "name": "Obstacle: tall column & rotated module",
           "passed": true,
-          "details": "PASS (simTime=19.4252s, path=3.3778m, joint=20.8398rad, cmds=32, dXY=0.0mm)",
+          "details": "PASS (simTime=7.6689s, path=3.3553m, joint=18.4612rad, cmds=10, dXY=0.0mm)",
           "metrics": {
-            "simTime": 19.4252,
-            "totalJointMovement": 20.8398,
-            "endEffectorPathLength": 3.3778,
-            "commandCount": 32,
-            "moveCommandCount": 30,
+            "simTime": 7.6689,
+            "totalJointMovement": 18.4612,
+            "endEffectorPathLength": 3.3553,
+            "commandCount": 10,
+            "moveCommandCount": 8,
             "gripperCommandCount": 2,
             "collisionCount": 0,
             "constraintViolationCount": 0,
-            "minObservedClearance": 0.0014
+            "minObservedClearance": 0.001
           }
         },
         {
           "name": "Obstacle: inner corridor equipment rack",
           "passed": true,
-          "details": "PASS (simTime=19.2441s, path=3.3166m, joint=19.6777rad, cmds=31, dXY=0.0mm)",
+          "details": "PASS (simTime=6.3587s, path=3.3434m, joint=13.8789rad, cmds=8, dXY=0.0mm)",
           "metrics": {
-            "simTime": 19.2441,
-            "totalJointMovement": 19.6777,
-            "endEffectorPathLength": 3.3166,
-            "commandCount": 31,
-            "moveCommandCount": 29,
+            "simTime": 6.3587,
+            "totalJointMovement": 13.8789,
+            "endEffectorPathLength": 3.3434,
+            "commandCount": 8,
+            "moveCommandCount": 6,
             "gripperCommandCount": 2,
             "collisionCount": 0,
             "constraintViolationCount": 0,
-            "minObservedClearance": 0.0004
+            "minObservedClearance": 0.0008
           }
         },
         {
           "name": "Fault & Noise: sensor uncertainty + GRIPPER_SLIP_FAULT",
           "passed": true,
-          "details": "PASS (simTime=18.426s, path=3.3426m, joint=17.5181rad, cmds=34, dXY=2.1mm)",
+          "details": "PASS (simTime=7.0293s, path=3.3841m, joint=15.2961rad, cmds=10, dXY=2.1mm)",
           "metrics": {
-            "simTime": 18.426,
-            "totalJointMovement": 17.5181,
-            "endEffectorPathLength": 3.3426,
-            "commandCount": 34,
-            "moveCommandCount": 30,
+            "simTime": 7.0293,
+            "totalJointMovement": 15.2961,
+            "endEffectorPathLength": 3.3841,
+            "commandCount": 10,
+            "moveCommandCount": 6,
             "gripperCommandCount": 4,
             "collisionCount": 0,
             "constraintViolationCount": 0,
-            "minObservedClearance": 0.0013
+            "minObservedClearance": 0
           }
         }
       ]
@@ -122,7 +122,7 @@
         "mode": "js-module",
         "target": "candidate/controller/missionController.js"
       },
-      "timestamp": "2026-12-11T06:12:53.008Z",
+      "timestamp": "2026-12-11T06:39:02.506Z",
       "baselineSummary": {
         "currentAvgSimTime": 7.0063,
         "baselineAvgSimTime": 18.6266,
@@ -247,5 +247,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-11T06:12:53.010Z"
+  "updatedAt": "2026-12-11T06:39:02.508Z"
 }

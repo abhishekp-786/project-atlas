@@ -113,7 +113,12 @@ export function createAtlasApiMiddleware() {
 
       if (url === '/api/black-box' && req.method === 'GET') {
         if (!fs.existsSync(BLACK_BOX_DATA)) {
-          return sendJson(res, 200, { ok: true, data: null });
+          const handoverPath = path.join(REPO_ROOT, 'candidate', 'black-box', 'handover.json');
+          if (!fs.existsSync(handoverPath)) {
+            return sendJson(res, 200, { ok: true, data: null });
+          }
+          const data = JSON.parse(fs.readFileSync(handoverPath, 'utf8'));
+          return sendJson(res, 200, { ok: true, data });
         }
         const data = JSON.parse(fs.readFileSync(BLACK_BOX_DATA, 'utf8'));
         return sendJson(res, 200, { ok: true, data });
